@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins', sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background-color: #0B050F;
+}
+.header{
+    background-color: #0B050F;
+    min-height: auto;
+    width: 100%;
+    position: relative;
+}
+nav{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 60px;
+    position: sticky;
+    top: 0;
+    z-index: 1000; 
+    background-color: #0B050F;
+}
+.logo{
+    width: 100px;
+    cursor: pointer;
+}
+nav ul{
+    list-style: none;
+    width: 100%;
+    text-align: right;
+}
+nav ul li{
+    display: inline-block;
+    margin: 10px 20px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav ul li a:hover{
+    color: #9E58CB;
+}
+.vector-container {
+    width: 100%; 
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+}
+.vector-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20%;
+    background: linear-gradient(to bottom, rgba(11, 5, 15, 1), rgba(11, 5, 15, 0));
+}
+
+.vector {
+    height: 100%;
+    max-width: 100%;
+    display: block;
+    object-fit: contain;
+}
+.games {
+    width: 100%;
+    height: auto; 
+    background-image: linear-gradient(to bottom, #0B050F, #9E58CB);
+    text-align: center; 
+    color: white;
+    padding: 20px 0; 
+}
+.games h1{
+    color: #fff;
+    width: 100%;
+    font-size: 42px;
+    top: 0;
+    text-shadow: 0px 0px 28px #bd6fee;
+}
+.games-container{
+    padding-top: 50px;
+}
+.games{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.snake, .tictactoe, .Epuzzle, .memorymatch, .wordscramble, .agecalculator{
+    margin: 30px 20px;
+    width: auto; 
+    max-width: 400px;
+    height: auto;
+    border-radius: 30px;
+    overflow: hidden;
+    display: inline-block;
+    position: relative;
+}
+.games img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.snake .above,
+.tictactoe .above,
+.Epuzzle .above,
+.memorymatch .above,
+.wordscramble .above,
+.agecalculator .above {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    opacity: 0;
+    transition: opacity 0.5s;
+    display: flex;
+    justify-content: left;
+    align-items: last baseline;
+    padding: 10px;
+}
+
+.snake:hover .above,
+.tictactoe:hover .above,
+.Epuzzle:hover .above,
+.memorymatch:hover .above,
+.wordscramble:hover .above,
+.agecalculator:hover .above {
+    opacity: 0.7;
+}
+
+.games-container h2 {
+    color: white;
+    font-size: 20px;
+    text-align: left;
+    height: 20%;
+    width: auto;
+    padding-left: 20px;
+}

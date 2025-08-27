@@ -1,0 +1,70 @@
+/* RESET */
+html {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+body {
+    padding: 0;
+    margin: 0;
+}
+/* END RESET */
+
+html {
+    height: 100%;
+}
+
+body {
+    height: 100%;
+}
+
+.view-screen {
+    width: 100%;
+    height: 100%;
+    background-color: #0B050F;
+    border: 1px solid #444444;
+}
+
+.eight-puzzle {
+    margin: 0;
+    width: 272px; /* 270 + 4 (borders) */
+    height: 272px; /* 270 + 4 (borders) */
+    border: 2px solid #9E58CB;
+    padding: 5px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+    .eight-puzzle ul {
+        margin: 0;
+        padding: 0;
+
+        list-style: none;
+        font-size: 0;
+    }
+    .eight-puzzle li {
+        display: inline-block;
+        margin: 5px;
+        width: 76px; 
+        height: 76px; 
+        border: 2px solid #9E58CB;
+
+        line-height: 76px;
+        font-size: 40px;
+        text-align: center;
+    }
+        .eight-puzzle li.incorrect {
+            background-color: #da9fff;
+            color: #ce0000;
+        }
+
+        .eight-puzzle li.correct {
+            background-color: #da9fff;
+            color: #0B050F;
+        }
